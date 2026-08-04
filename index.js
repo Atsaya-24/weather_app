@@ -1,0 +1,1 @@
+// This file contains utility functions that may be used throughout the application.
