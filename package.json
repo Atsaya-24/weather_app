@@ -1,0 +1,17 @@
+{
+  "name": "weather-app-backend",
+  "version": "1.0.0",
+  "description": "A backend service for a Weather App that fetches weather data from OpenWeather API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^0.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
